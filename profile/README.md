@@ -14,6 +14,8 @@
 |---|---|
 | [Craftoria](https://github.com/paradoxity-games/craftoria) (alpha) | Your own Minecraft, and Craftoria from CurseForge on a PC |
 
+| [Ben 10: Protector of Earth](https://github.com/paradoxity-games/ben-10) | Your own Wii disc (US version) |
+
 More are on their way.
 
 **Every game is a project of its own,** with its page, its versions and its reports. We host no discs, no modpacks and no links to them, and please don't ask for any.
