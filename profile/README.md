@@ -10,7 +10,11 @@
   <a href="https://github.com/paradoxity-launcher/.github/blob/main/CONTRIBUTING.md#bring-a-port"><img src="https://raw.githubusercontent.com/paradoxity-games/.github/main/art/port.svg" alt="Bring a port" height="46"></a>
 </p>
 
-**The first games are on their way.** They will stand here.
+| Game | You need |
+|---|---|
+| [Craftoria](https://github.com/paradoxity-games/craftoria) (alpha) | Your own Minecraft, and Craftoria from CurseForge on a PC |
+
+More are on their way.
 
 **Every game is a project of its own,** with its page, its versions and its reports. We host no discs, no modpacks and no links to them, and please don't ask for any.
 
